@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Jona404p"><img src="https://img.shields.io/badge/GitHub-Jona404p-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de Jonathan Paniagua" /></a>
-  <a href="https://www.linkedin.com/in/jonathan-paniagua-63a05b39a/"><img src="https://img.shields.io/badge/LinkedIn-Jonathan%20Paniagua-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Jonathan Paniagua" /></a>
+  <a href="https://www.linkedin.com/in/jonathan-paniagua-vazquez/"><img src="https://img.shields.io/badge/LinkedIn-Jonathan%20Paniagua-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Jonathan Paniagua" /></a>
   <img src="https://img.shields.io/badge/Location-Durango%2C%20Mexico-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación: Durango, México" />
   <img src="https://img.shields.io/badge/Open%20to-Internships%20%7C%20Junior%20Roles%20%7C%20Freelance-16A34A?style=for-the-badge" alt="Abierto a prácticas, puestos junior y freelance" />
 </p>
@@ -108,7 +108,7 @@ A web platform that analyzes both the final content of a document and the proces
 
 `JavaScript` `React` `Supabase` `AI Integration`
 
-[🔗 Live demo: docvouch.com](https://docvouch.com/) · [📂 Repository](https://github.com/Jona404p/DOCVOUCH)
+[🔗 docvouch.com](https://docvouch.com/) · [📂 Repository](https://github.com/Jona404p/DOCVOUCH)
 
 ---
 
